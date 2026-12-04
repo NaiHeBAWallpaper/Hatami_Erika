@@ -1,3 +1,5 @@
+![Hatami Erika wallpaper preview](assets/loading.jpg)
+
 # Hatami Erika
 
 A Blue Archive web wallpaper for Wallpaper Engine.
